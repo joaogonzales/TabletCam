@@ -235,7 +235,7 @@ namespace TFMusic_New
             {
                 //trackBar2.Maximum = Convert.ToInt32(axWindowsMediaPlayer1.currentMedia.duration);
                 trackBar2.Value = Convert.ToInt32(axWindowsMediaPlayer1.Ctlcontrols.currentPosition);
-                lblTempo.Text = TimeSpan.FromMinutes(Math.Floor(Convert.ToDouble(axWindowsMediaPlayer1.currentMedia.duration - axWindowsMediaPlayer1.Ctlcontrols.currentPosition))).ToString();
+                lblTempo.Text = TimeSpan.FromSeconds(Math.Floor(Convert.ToDouble(axWindowsMediaPlayer1.currentMedia.duration - axWindowsMediaPlayer1.Ctlcontrols.currentPosition))).ToString();
             }
             catch (Exception ex)
             {
